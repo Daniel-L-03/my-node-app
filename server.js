@@ -25,8 +25,8 @@ const log = (msg, extra = {}) =>
 
 app.get("/", (req, res) => {
   res.send(`
-    <h1>${greeting()}</h1>
-    <h2>This site is proprietary and owned by LZR Incorp. any outside access is strictly prohibited and will be prosecuted by law!</h2>
+    <h1>${greeting()} - v2</h1>
+    <h2>This site is V2 and proprietary and owned by LZR Incorp. any outside access is strictly prohibited and will be prosecuted by law!</h2>
     <p>Deployt von NACHNAME über GitHub Actions</p>
     <p>Site: <b>${site}</b> · Instance: <b>${instance}</b> · Node ${process.version}</p>
     <ul>
