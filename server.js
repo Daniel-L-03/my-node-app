@@ -15,7 +15,7 @@ const site = process.env.WEBSITE_SITE_NAME || "local";
 const instance = (process.env.WEBSITE_INSTANCE_ID || os.hostname()).slice(0, 8);
 
 // Eigene App Settings (Demo 2 – Konfiguration)
-const greeting = () => process.env.GREETING ?? "Hello local";
+const greeting = () => process.env.GREETING ?? "Hello local GANGSTER";
 
 // Pro Instanz umschaltbar, um Health Check zu demonstrieren (Demo 3)
 let healthy = true;
@@ -26,6 +26,7 @@ const log = (msg, extra = {}) =>
 app.get("/", (req, res) => {
   res.send(`
     <h1>${greeting()}</h1>
+    <h2>This site is proprietary and owned by LZR Incorp. any outside access is strictly prohibited and will be prosecuted by law!</h2>
     <p>Deployt von NACHNAME über GitHub Actions</p>
     <p>Site: <b>${site}</b> · Instance: <b>${instance}</b> · Node ${process.version}</p>
     <ul>
